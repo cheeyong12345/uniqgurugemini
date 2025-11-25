@@ -1,0 +1,90 @@
+{
+  "products": [
+    {
+      "id": "P001",
+      "name": "Premium Wireless Headphones",
+      "category": "Electronics",
+      "price": 199.99,
+      "description": "High-quality wireless headphones with active noise cancellation, 30-hour battery life, and premium sound quality. Compatible with all Bluetooth devices.",
+      "features": [
+        "Active Noise Cancellation",
+        "30-hour battery life",
+        "Bluetooth 5.0",
+        "Foldable design",
+        "Includes carrying case"
+      ],
+      "availability": "In Stock",
+      "warranty": "2 years"
+    },
+    {
+      "id": "P002",
+      "name": "Ergonomic Office Chair",
+      "category": "Furniture",
+      "price": 349.99,
+      "description": "Professional ergonomic office chair with lumbar support, adjustable height, and breathable mesh back. Perfect for long work hours.",
+      "features": [
+        "Lumbar support",
+        "Adjustable height and armrests",
+        "Breathable mesh back",
+        "360-degree swivel",
+        "Maximum weight capacity: 300 lbs"
+      ],
+      "availability": "In Stock",
+      "warranty": "5 years"
+    },
+    {
+      "id": "P003",
+      "name": "Smart Fitness Tracker",
+      "category": "Wearables",
+      "price": 129.99,
+      "description": "Track your fitness goals with this water-resistant smart tracker. Monitors heart rate, steps, sleep, and includes GPS tracking.",
+      "features": [
+        "Heart rate monitoring",
+        "GPS tracking",
+        "Water-resistant up to 50m",
+        "7-day battery life",
+        "Compatible with iOS and Android"
+      ],
+      "availability": "In Stock",
+      "warranty": "1 year"
+    },
+    {
+      "id": "P004",
+      "name": "Stainless Steel Water Bottle",
+      "category": "Accessories",
+      "price": 29.99,
+      "description": "Eco-friendly insulated water bottle that keeps drinks cold for 24 hours or hot for 12 hours. BPA-free and dishwasher safe.",
+      "features": [
+        "Double-wall vacuum insulation",
+        "Keeps cold 24hrs, hot 12hrs",
+        "BPA-free",
+        "Leak-proof lid",
+        "Available in 5 colors"
+      ],
+      "availability": "In Stock",
+      "warranty": "Lifetime warranty"
+    },
+    {
+      "id": "P005",
+      "name": "4K Action Camera",
+      "category": "Electronics",
+      "price": 299.99,
+      "description": "Capture your adventures in stunning 4K resolution. Waterproof up to 33ft without a case. Includes voice control and image stabilization.",
+      "features": [
+        "4K video recording",
+        "Waterproof to 33ft",
+        "Voice control",
+        "Image stabilization",
+        "Wi-Fi and Bluetooth connectivity"
+      ],
+      "availability": "Limited Stock",
+      "warranty": "1 year"
+    }
+  ],
+  "policies": {
+    "shipping": "Free shipping on orders over $50. Standard delivery in 5-7 business days.",
+    "returns": "30-day money-back guarantee. Items must be in original condition.",
+    "warranty": "All products include manufacturer warranty. Extended warranties available.",
+    "support": "24/7 customer support via WhatsApp, email, or phone."
+  }
+}

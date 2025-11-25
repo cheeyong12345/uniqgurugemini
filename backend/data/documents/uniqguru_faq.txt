@@ -1,0 +1,235 @@
+Uniqguru ~ Reinventing Classroom
+Educational Platform FAQ & Knowledge Base
+
+========================================
+=== ABOUT UNIQGURU / PLATFORM OVERVIEW ===
+========================================
+
+Q: What is Uniqguru?
+A: Uniqguru is a comprehensive educational platform that reinvents the classroom experience. We provide interactive teaching tools, question banks, smart assignments, digital whiteboards, remote teaching capabilities, video lessons, and communication tools for teachers and students.
+
+Q: What are the main features of Uniqguru?
+A: Uniqguru offers six main features:
+1. Question Bank - Create and manage different types of questions
+2. Smart Assignments - Create, distribute, and auto-grade assignments
+3. Interactive Pad Classroom - One-to-many teaching with digital whiteboards
+4. Remote Teaching - One-to-one and one-to-many online classes
+5. Video Lessons - Create, manage, and distribute video content
+6. Communications - Announcements, messaging, and video calls
+
+========================================
+=== QUESTION BANK ===
+========================================
+
+Q: What is the Question Bank feature?
+A: The Question Bank is a comprehensive question management system that allows teachers to create, manage, and categorize different types of questions for use in assignments and classrooms.
+
+Q: What types of questions can I create?
+A: You can create four types of questions:
+1. Multiple Choice questions
+2. True or False questions
+3. Fill in the Blank questions
+4. Subjective questions
+
+Q: How do I create questions in the Question Bank?
+A: Use the Create function in the Question Bank module. You can create multiple choice, true/false, fill in the blank, and subjective questions. Each question can be categorized and tagged for easy retrieval.
+
+Q: Can I organize questions by category?
+A: Yes! The Question Bank has a built-in management system that allows you to categorize and organize questions by topic, difficulty level, subject, or any custom category you create.
+
+Q: How can I manage my questions?
+A: The Question Bank includes a question management system where you can categorize, edit, delete, and search for questions. You can organize questions by subject, topic, difficulty, or custom tags.
+
+========================================
+=== SMART ASSIGNMENTS ===
+========================================
+
+Q: What are Smart Assignments?
+A: Smart Assignments is a feature that allows teachers to create assignments by selecting questions from the Question Bank, distribute them to students, and benefit from automatic grading for objective questions.
+
+Q: How do I create an assignment?
+A: Create assignments by picking questions from your Question Bank. You can select multiple questions, set due dates, and distribute the assignment to selected students or entire classes.
+
+Q: Does Uniqguru support auto-grading?
+A: Yes! Uniqguru provides automatic grading for Objective questions, True or False questions, and Fill in the Blank questions. Subjective questions require manual grading by the teacher.
+
+Q: What types of questions are auto-graded?
+A: Three types of questions are automatically graded:
+1. Objective (Multiple Choice) questions
+2. True or False questions
+3. Fill in the Blank questions
+
+Q: Can I see assignment performance reports?
+A: Yes! Teachers can access detailed student performance reports for each assignment, showing scores, time taken, question-by-question analysis, and class statistics.
+
+Q: How do students submit assignments?
+A: Students receive assignments through the platform, complete them online, and submit them digitally. All submissions are automatically timestamped and recorded.
+
+========================================
+=== INTERACTIVE PAD CLASSROOM ===
+========================================
+
+Q: What is Interactive Pad Classroom?
+A: Interactive Pad Classroom is a one-to-many teaching feature where the teacher can conduct interactive classes and each student has their own dedicated digital whiteboard for individual work.
+
+Q: How does the digital whiteboard work?
+A: The teacher has a main digital whiteboard for demonstration. Each student receives their own digital whiteboard where they can write solutions separately. This allows for individual work while the teacher monitors all students.
+
+Q: Can I pull questions from Question Bank during class?
+A: Yes! Teachers can pull questions directly from the Question Bank during Interactive Pad Classroom sessions for real-time problem-solving activities.
+
+Q: Can students collaborate in Pad Classroom?
+A: Yes! Teachers can initiate collaboration sessions where selected students can discuss and work together on a chosen student's solution. This peer learning approach is highly effective.
+
+Q: Can I conduct tests in Pad Classroom?
+A: Yes! Teachers can conduct tests effortlessly by distributing problem sets to all students in the Pad Classroom. Each student works independently on their digital whiteboard.
+
+Q: Can I see student performance during class?
+A: Yes! Teachers can access real-time student performance data after each problem-solving session or test conducted in Pad Classroom.
+
+Q: What is the collaboration feature?
+A: The collaboration feature allows teachers to select a few students to start a discussion on any student's solution. Students can learn from their peers, which is proven to be one of the most effective learning methods.
+
+========================================
+=== REMOTE TEACHING ===
+========================================
+
+Q: Does Uniqguru support remote teaching?
+A: Yes! Uniqguru provides comprehensive remote teaching capabilities for both one-to-one tutoring and one-to-many classroom instruction.
+
+Q: What is one-to-one tutoring?
+A: One-to-one tutoring allows teachers to provide direct, personalized tutoring to individual students using real-time video calls and a shared digital whiteboard.
+
+Q: Can I teach a class remotely?
+A: Yes! One-to-many remote teaching makes it possible for teachers and students from different geographical locations to be in the same virtual interactive classroom simultaneously.
+
+Q: Does remote teaching include video calls?
+A: Yes! Remote teaching includes real-time video calling capabilities along with digital whiteboard collaboration tools.
+
+Q: Can students from different locations join the same class?
+A: Absolutely! Uniqguru's remote teaching feature connects teachers and students from different geographical locations into the same virtual interactive classroom in real-time.
+
+========================================
+=== VIDEO LESSONS ===
+========================================
+
+Q: Can I create video lessons on Uniqguru?
+A: Yes! Uniqguru provides digital whiteboard recording capability for creating short video lessons quickly and easily.
+
+Q: How do I create a video lesson?
+A: Use the Create function with the digital whiteboard recording feature. You can record yourself teaching on the digital whiteboard to create engaging video lessons.
+
+Q: How do I manage my video lessons?
+A: Uniqguru includes a built-in video library system where you can upload, organize, categorize, and manage all your teaching video files.
+
+Q: Can I schedule video lessons?
+A: Yes! Teachers can schedule video lessons in the classroom timetable. Students will see scheduled videos in their calendar and can access them at the scheduled time.
+
+Q: Can students watch videos anytime?
+A: Yes! Students can access and playback video lessons anytime, anywhere through the platform. This allows for flexible, self-paced learning.
+
+Q: Is there a video library?
+A: Yes! Uniqguru has a built-in video library system for organizing and managing all teaching videos. Teachers can categorize videos by subject, topic, or lesson.
+
+========================================
+=== COMMUNICATIONS ===
+========================================
+
+Q: What communication features does Uniqguru have?
+A: Uniqguru provides three main communication features:
+1. Announcements - Broadcast messages to the class
+2. Private Messages - One-on-one instant messaging
+3. Audio/Video Calls - Private calls with digital whiteboard
+
+Q: Can I make announcements to my class?
+A: Yes! Teachers and students can broadcast announcements to the entire class within the platform. All class members will receive the announcement notification.
+
+Q: Does Uniqguru have a messaging system?
+A: Yes! Uniqguru includes private instant messaging. Teachers and students can add friends and send private messages to communicate one-on-one.
+
+Q: Can I make video calls on Uniqguru?
+A: Yes! Private audio and video calls are supported with digital whiteboard collaboration. This is perfect for private tutoring sessions or student discussions.
+
+Q: Does the video call include a whiteboard?
+A: Yes! Audio and video calls include a shared digital whiteboard for collaboration, problem-solving, and private tutoring.
+
+Q: Can students message each other?
+A: Yes! Students can add other students as friends and communicate via private instant messaging within the platform.
+
+========================================
+=== DIGITAL WHITEBOARD ===
+========================================
+
+Q: What is the digital whiteboard?
+A: The digital whiteboard is an interactive canvas where teachers and students can write, draw, solve problems, and collaborate in real-time. It's available in classrooms, remote teaching, and video calls.
+
+Q: Can each student have their own whiteboard?
+A: Yes! In Interactive Pad Classroom, every student has their own dedicated digital whiteboard where they can work independently while the teacher monitors.
+
+Q: Can I record my whiteboard sessions?
+A: Yes! The digital whiteboard includes recording capability, which you can use to create video lessons.
+
+Q: Is the whiteboard available during video calls?
+A: Yes! The digital whiteboard is available during private audio/video calls for collaboration and tutoring.
+
+========================================
+=== CLASS MANAGEMENT ===
+========================================
+
+Q: Can I track student performance?
+A: Yes! Uniqguru provides comprehensive performance tracking:
+- Assignment reports with detailed statistics
+- Class performance data after Pad Classroom sessions
+- Individual student progress tracking
+- Question-by-question analysis
+
+Q: Can I see which students completed assignments?
+A: Yes! Assignment reports show submission status, completion rates, scores, and time taken for each student.
+
+Q: Can I monitor students during class?
+A: Yes! In Interactive Pad Classroom, teachers can monitor all students' digital whiteboards in real-time to see their work and progress.
+
+========================================
+=== TECHNICAL REQUIREMENTS ===
+========================================
+
+Q: What devices can I use Uniqguru on?
+A: Uniqguru is a platform accessible through web browsers and supports various devices including computers, tablets, and smartphones for maximum flexibility.
+
+Q: Do I need special software?
+A: Uniqguru is web-based, so you only need a modern web browser and internet connection. No special software installation is required.
+
+Q: Can multiple teachers use the same account?
+A: Each teacher should have their own account for proper tracking and organization. Contact support for school-wide or institution-level account management.
+
+========================================
+=== GETTING STARTED ===
+========================================
+
+Q: How do I get started with Uniqguru?
+A: To get started:
+1. Create your teacher account
+2. Set up your first class and add students
+3. Build your Question Bank with questions
+4. Create your first assignment or schedule a Pad Classroom session
+5. Explore video lessons and communication features
+
+Q: How do I add students to my class?
+A: You can add students by inviting them via email or by sharing a class code. Students create their accounts and join using the code.
+
+Q: Is there training available?
+A: Yes! Uniqguru provides tutorials, documentation, and support to help teachers get started and make the most of all features.
+
+========================================
+=== SUPPORT ===
+========================================
+
+Q: How do I get help with Uniqguru?
+A: You can access support through:
+- Help documentation within the platform
+- Contact support team via email or chat
+- Watch tutorial videos
+- Join the Uniqguru teacher community
+
+Q: Who can I contact for technical issues?
+A: For technical issues, contact the Uniqguru support team through the platform's help section or via email support@uniqguru.com.

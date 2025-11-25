@@ -1,0 +1,126 @@
+Multilingual Customer Service FAQ
+客户服务常见问题 (Chinese)
+Soalan Lazim Perkhidmatan Pelanggan (Malay)
+
+========================================
+=== BUSINESS HOURS / 营业时间 / JAM PERNIAGAAN ===
+========================================
+
+[English]
+Q: What are your business hours?
+A: We are open Monday to Friday, 9:00 AM to 6:00 PM (GMT+8). Closed on weekends and public holidays.
+
+[中文]
+Q: 你们的营业时间是什么时候？
+A: 我们的营业时间是周一至周五，上午9点到下午6点（GMT+8）。周末和公共假期休息。
+
+[Bahasa Melayu]
+Q: Apakah waktu perniagaan anda?
+A: Kami beroperasi Isnin hingga Jumaat, 9:00 pagi hingga 6:00 petang (GMT+8). Tutup pada hujung minggu dan cuti umum.
+
+========================================
+=== SHIPPING / 运送 / PENGHANTARAN ===
+========================================
+
+[English]
+Q: How long does shipping take?
+A: Standard shipping takes 3-5 business days within Malaysia. Express shipping takes 1-2 business days. International shipping may take 7-14 days.
+
+Q: What are the shipping costs?
+A: Standard shipping is RM10 for orders under RM100. Free shipping on orders over RM100. Express shipping is RM25.
+
+[中文]
+Q: 运送需要多长时间？
+A: 马来西亚国内标准运送需要3-5个工作日。快递运送需要1-2个工作日。国际运送可能需要7-14天。
+
+Q: 运费是多少？
+A: 订单金额低于RM100的标准运费为RM10。订单超过RM100免运费。快递运费为RM25。
+
+[Bahasa Melayu]
+Q: Berapa lama masa penghantaran?
+A: Penghantaran standard mengambil masa 3-5 hari bekerja dalam Malaysia. Penghantaran ekspres mengambil 1-2 hari bekerja. Penghantaran antarabangsa mungkin mengambil 7-14 hari.
+
+Q: Berapakah kos penghantaran?
+A: Penghantaran standard adalah RM10 untuk pesanan di bawah RM100. Penghantaran percuma untuk pesanan melebihi RM100. Penghantaran ekspres adalah RM25.
+
+========================================
+=== PAYMENT / 付款方式 / PEMBAYARAN ===
+========================================
+
+[English]
+Q: What payment methods do you accept?
+A: We accept credit cards (Visa, Mastercard), online banking (FPX), e-wallets (Touch 'n Go, GrabPay, Boost), and cash on delivery (COD) for orders under RM500.
+
+[中文]
+Q: 你们接受什么付款方式？
+A: 我们接受信用卡（Visa、Mastercard）、网上银行（FPX）、电子钱包（Touch 'n Go、GrabPay、Boost）以及货到付款（COD，限RM500以下的订单）。
+
+[Bahasa Melayu]
+Q: Apakah kaedah pembayaran yang anda terima?
+A: Kami menerima kad kredit (Visa, Mastercard), perbankan online (FPX), e-dompet (Touch 'n Go, GrabPay, Boost), dan bayaran tunai semasa penghantaran (COD) untuk pesanan di bawah RM500.
+
+========================================
+=== RETURNS / 退货 / PEMULANGAN ===
+========================================
+
+[English]
+Q: What is your return policy?
+A: We accept returns within 14 days of delivery. Items must be unused and in original packaging. Return shipping is free for defective items, otherwise customer pays RM15.
+
+Q: How long do refunds take?
+A: Refunds are processed within 5-7 business days after we receive your return. Refunds will be credited to your original payment method.
+
+[中文]
+Q: 你们的退货政策是什么？
+A: 我们接受在收货后14天内退货。商品必须未使用且保持原包装。如果是有缺陷的商品，退货运费免费，否则客户需支付RM15。
+
+Q: 退款需要多长时间？
+A: 我们在收到退货后的5-7个工作日内处理退款。退款将退回到您的原支付方式。
+
+[Bahasa Melayu]
+Q: Apakah polisi pemulangan anda?
+A: Kami menerima pemulangan dalam tempoh 14 hari selepas penghantaran. Barang mestilah tidak digunakan dan dalam pembungkusan asal. Penghantaran pemulangan percuma untuk barang yang rosak, jika tidak pelanggan perlu membayar RM15.
+
+Q: Berapa lama masa untuk bayaran balik?
+A: Bayaran balik diproses dalam masa 5-7 hari bekerja selepas kami menerima barang pemulangan anda. Bayaran balik akan dikreditkan kepada kaedah pembayaran asal anda.
+
+========================================
+=== CONTACT / 联系方式 / HUBUNGI KAMI ===
+========================================
+
+[English]
+Q: How can I contact customer service?
+A: You can reach us via:
+- WhatsApp: +60 12-345 6789
+- Email: support@example.com.my
+- Phone: 03-1234 5678 (Mon-Fri, 9 AM - 6 PM)
+- Live Chat: Available on our website during business hours
+
+[中文]
+Q: 我如何联系客服？
+A: 您可以通过以下方式联系我们：
+- WhatsApp: +60 12-345 6789
+- 电子邮件: support@example.com.my
+- 电话: 03-1234 5678（周一至周五，上午9点至下午6点）
+- 在线聊天: 营业时间内可在我们的网站上使用
+
+[Bahasa Melayu]
+Q: Bagaimana saya boleh menghubungi khidmat pelanggan?
+A: Anda boleh menghubungi kami melalui:
+- WhatsApp: +60 12-345 6789
+- E-mel: support@example.com.my
+- Telefon: 03-1234 5678 (Isnin-Jumaat, 9 pagi - 6 petang)
+- Sembang Langsung: Tersedia di laman web kami semasa waktu perniagaan
+
+========================================
+=== MIXED LANGUAGE EXAMPLE ===
+========================================
+
+Q: 你们接受credit card吗？
+A: 是的！我们接受Visa和Mastercard信用卡。我们也接受online banking (FPX)和e-wallet如Touch 'n Go, GrabPay, Boost等。
+
+Q: Boleh COD tak?
+A: Boleh! Kami menerima COD (Cash on Delivery) untuk pesanan di bawah RM500. Untuk pesanan lebih dari RM500, sila gunakan pembayaran online.
+
+Q: 免费shipping吗？
+A: Yes! 订单超过RM100可享有免费标准运送。订单低于RM100需支付RM10运费。Express shipping is RM25 regardless of order amount.

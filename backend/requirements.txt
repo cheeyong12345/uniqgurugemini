@@ -1,0 +1,57 @@
+# Core LangChain - Latest versions
+langchain
+langchain-community
+langchain-core
+
+# LLM Providers
+langchain-openai
+langchain-anthropic
+openai
+langchain-google-genai
+google-generativeai
+
+# Local LLM Support
+langchain-ollama
+
+# Vector Stores
+chromadb
+faiss-cpu
+
+# Embeddings
+sentence-transformers
+
+# Database
+pymysql
+sqlalchemy
+
+# Web Framework
+Django
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+django-environ
+gunicorn
+pydantic
+pydantic-settings
+
+# WhatsApp Integration (Twilio)
+twilio
+
+# Document Loaders
+pypdf
+python-docx
+beautifulsoup4
+lxml
+
+# Utilities
+python-dotenv
+python-multipart
+httpx
+deepgram-sdk
+
+# Logging and Monitoring
+loguru
+
+# Data Processing
+pandas
+numpy

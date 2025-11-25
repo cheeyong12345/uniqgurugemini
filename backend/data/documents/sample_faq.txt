@@ -1,0 +1,82 @@
+Customer Service FAQ - Sample Knowledge Base
+
+=== Business Hours ===
+Q: What are your business hours?
+A: We are open Monday to Friday from 9:00 AM to 6:00 PM EST. We are closed on weekends and public holidays.
+
+Q: Can I contact support outside business hours?
+A: Outside business hours, you can leave a message and we'll get back to you on the next business day. For urgent matters, please use our emergency hotline.
+
+=== Shipping & Delivery ===
+Q: How long does shipping take?
+A: Standard shipping takes 5-7 business days. Express shipping takes 2-3 business days. International shipping may take 10-15 business days depending on the destination.
+
+Q: What are the shipping costs?
+A: Standard shipping is $5.99 for orders under $50. Free shipping on orders over $50. Express shipping is $15.99 regardless of order amount.
+
+Q: How can I track my order?
+A: Once your order ships, you'll receive a tracking number via email. You can use this number on our website or the carrier's website to track your package.
+
+Q: Do you ship internationally?
+A: Yes, we ship to most countries worldwide. International shipping rates vary by destination. Please check at checkout for specific rates.
+
+=== Returns & Refunds ===
+Q: What is your return policy?
+A: We accept returns within 30 days of delivery. Items must be unused and in original packaging. Return shipping is free for defective items.
+
+Q: How long do refunds take?
+A: Refunds are processed within 5-7 business days after we receive your return. The refund will be credited to your original payment method.
+
+Q: Can I exchange an item?
+A: Yes, you can exchange items for a different size or color within 30 days. Contact our support team to initiate an exchange.
+
+=== Payment & Pricing ===
+Q: What payment methods do you accept?
+A: We accept all major credit cards (Visa, Mastercard, American Express), PayPal, Apple Pay, and Google Pay.
+
+Q: Is my payment information secure?
+A: Yes, we use industry-standard SSL encryption to protect your payment information. We never store your full credit card details.
+
+Q: Do you offer price matching?
+A: Yes, we offer price matching for identical items sold by authorized retailers. Contact us within 7 days of purchase with proof of the lower price.
+
+=== Account & Orders ===
+Q: How do I create an account?
+A: Click "Sign Up" in the top right corner, enter your email and create a password. You'll receive a confirmation email to verify your account.
+
+Q: I forgot my password. What should I do?
+A: Click "Forgot Password" on the login page and enter your email. We'll send you a password reset link.
+
+Q: How can I view my order history?
+A: Log into your account and click "Order History" in your account dashboard. You'll see all your past orders and their status.
+
+Q: Can I cancel my order?
+A: Orders can be cancelled within 24 hours of placement. After that, the order may have already shipped and you'll need to use our return process.
+
+=== Products ===
+Q: Are your products under warranty?
+A: Yes, all products come with a 1-year manufacturer's warranty covering defects. Extended warranties are available for purchase.
+
+Q: How do I know what size to order?
+A: Each product page has a detailed size guide. You can also contact our customer service team for personalized sizing assistance.
+
+Q: When will out-of-stock items be available?
+A: Restocking times vary by product. You can sign up for restock notifications on the product page to be alerted when items are back in stock.
+
+=== Technical Support ===
+Q: My product isn't working. What should I do?
+A: First, check the troubleshooting guide included with your product. If that doesn't help, contact our technical support team with your order number and a description of the issue.
+
+Q: Do you offer installation services?
+A: We offer installation guides and video tutorials for most products. Professional installation services are available in select areas for an additional fee.
+
+=== Contact Information ===
+Q: How can I contact customer service?
+A: You can reach us via:
+- WhatsApp: Message us directly
+- Email: support@example.com
+- Phone: 1-800-123-4567 (Monday-Friday, 9 AM - 6 PM EST)
+- Live Chat: Available on our website during business hours
+
+Q: How quickly will I get a response?
+A: We typically respond to emails within 24 hours during business days. WhatsApp and live chat responses are usually within a few minutes during business hours.
